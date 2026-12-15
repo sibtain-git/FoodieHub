@@ -1,0 +1,61 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootScroll" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#FFF8F2" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="GOOD FOOD, GOOD MOOD" android:textColor="#F06432" android:textStyle="bold" android:textSize="11sp" android:letterSpacing="0.12"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Foodie Hub" android:textColor="#292321" android:textSize="30sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <TextView android:id="@+id/cartBadge" android:layout_width="48dp" android:layout_height="48dp"
+                android:gravity="center" android:text="🛒\n0" android:textSize="14sp"
+                android:textColor="#FFFFFF" android:background="@drawable/promo_bg"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="What are you craving today?"
+            android:textColor="#292321" android:textSize="21sp" android:textStyle="bold"/>
+        <EditText android:id="@+id/searchBox" android:layout_width="match_parent" android:layout_height="50dp"
+            android:layout_marginTop="12dp" android:paddingHorizontal="16dp" android:hint="  Search your favourite food..."
+            android:singleLine="true" android:background="@drawable/card_bg" android:textColor="#292321"
+            android:textColorHint="#9B918B"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="125dp"
+            android:layout_marginTop="18dp" android:padding="18dp" android:gravity="center_vertical"
+            android:orientation="vertical" android:background="@drawable/promo_bg">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="SPECIAL OFFER  ✨" android:textColor="#FFF3E8" android:textStyle="bold" android:textSize="12sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Get 20% OFF" android:textColor="#FFFFFF" android:textSize="25sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="On your first order • Use code: YUMMY20" android:textColor="#FFF4ED" android:textSize="12sp"/>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Popular picks"
+            android:textColor="#292321" android:textSize="21sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="Freshly prepared, just for you"
+            android:textColor="#8C817A" android:textSize="13sp"/>
+
+        <LinearLayout android:id="@+id/menuContainer" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="12dp"/>
+
+        <TextView android:id="@+id/orderSummary" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:padding="16dp" android:background="@drawable/card_bg"
+            android:text="Your cart is empty. Add something delicious!"
+            android:textColor="#554B45" android:textSize="14sp"/>
+        <Button android:id="@+id/checkoutButton" android:layout_width="match_parent" android:layout_height="54dp"
+            android:layout_marginTop="12dp" android:text="Place Order"
+            android:textAllCaps="false" android:textStyle="bold" android:textColor="#FFFFFF"
+            android:backgroundTint="#F06432"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:gravity="center" android:text="Made with ♥ at Foodie Hub"
+            android:textColor="#A69A92" android:textSize="12sp" android:paddingBottom="12dp"/>
+    </LinearLayout>
+</ScrollView>
